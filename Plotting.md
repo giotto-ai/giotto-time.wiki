@@ -1,0 +1,1 @@
+We can take inspiration about adding function to plot the time series data from [here](https://otexts.com/fpp2/graphics.html).

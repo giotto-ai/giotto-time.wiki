@@ -10,6 +10,11 @@ A good overview of some fundamental forecasting methods is available [here](http
 
 - [STL decomposition](https://otexts.com/fpp2/stl.html)
 
+## Regression models
+
+We already implemented a nice interface for regression models.
+What is missing is a way to automatically add a lot of [potentially useful predictors](https://otexts.com/fpp2/useful-predictors.html) automatically to the `X` matrix. What I have in mind is something similar to the `fast.ai` `get_transforms()` function, that automatically generates time series features.
+
 ## Exponential smoothing
 
 The standard [method](https://otexts.com/fpp2/expsmooth.html) is simple. However it is not linear in the weights.

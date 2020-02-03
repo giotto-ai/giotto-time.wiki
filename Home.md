@@ -1,5 +1,5 @@
 Welcome to the `giotto-time` wiki!
 
-- [Traditional Time Series forecasting models](Traditional-Time-Series-forecasting-models)
-- [Time Series metrics](Metrics)
+- [Traditional forecasting models](Traditional-Time-Series-forecasting-models)
+- [Metrics](Metrics)
 - [Plotting](Plotting)

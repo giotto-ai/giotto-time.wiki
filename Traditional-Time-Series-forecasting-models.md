@@ -2,6 +2,10 @@ This wiki page is dedicated to the discussion of traditional time series models 
 
 A good overview of some fundamental forecasting methods is available [here](https://towardsdatascience.com/an-overview-of-time-series-forecasting-models-a2fa7a358fcb).
 
+## Simple methods
+
+- [Naive methods](https://otexts.com/fpp2/simple-methods.html) (Average, Naive, Seasonal naive, Drift). They are simple to implement and they should be there in a time series library. The implementation should be quite easy and compatible with our framework.
+
 ## Seasonality
 
 - [STL decomposition](https://otexts.com/fpp2/stl.html)

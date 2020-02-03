@@ -1,0 +1,1 @@
+This wiki page is dedicated to the discussion of traditional time series models and how they fit into the `giotto-time` framework.

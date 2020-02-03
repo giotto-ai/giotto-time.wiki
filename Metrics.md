@@ -1,7 +1,7 @@
 We plan to integrate in `giotto-time` the following metrics:
 
-- [ ] [SMAPE](https://en.wikipedia.org/wiki/Symmetric_mean_absolute_percentage_error)
-- [ ] Max-error
+- [x] [SMAPE](https://en.wikipedia.org/wiki/Symmetric_mean_absolute_percentage_error)
+- [x] Max-error
 - [ ] Custom
 - [ ] [Sharpe ratio](https://en.wikipedia.org/wiki/Sharpe_ratio)
 - [ ] [MSE, logMSE](https://en.wikipedia.org/wiki/Mean_squared_error)

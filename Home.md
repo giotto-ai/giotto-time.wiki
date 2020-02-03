@@ -2,6 +2,6 @@
 
 Here are discussed the next improvements for the library.
 
-- [Traditional forecasting models](Traditional-Time-Series-forecasting-models)
+- [Traditional forecasting models](Traditional-forecasting-models)
 - [Metrics](Metrics)
 - [Plotting](Plotting)

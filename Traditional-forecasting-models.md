@@ -6,9 +6,16 @@ A good overview of some fundamental forecasting methods is available [here](http
 
 - [Naive methods](https://otexts.com/fpp2/simple-methods.html) (Average, Naive, Seasonal naive, Drift). They are simple to implement and they should be there in a time series library. The implementation should be quite easy and compatible with our framework.
 
-## Seasonality
+## Decomposition
 
-- [STL decomposition](https://otexts.com/fpp2/stl.html)
+A lot of decomposition methods are available. We should put some of them in the library.
+
+- (optional) [Classical](https://otexts.com/fpp2/classical-decomposition.html). Looks like deprecated though.
+- (optional) [X11](https://otexts.com/fpp2/x11.html). Better than the one before. The implementation does not look easy.
+- (optional) [SEATS](https://otexts.com/fpp2/seats.html). Only for monthly and quarter data.
+- [STL decomposition](https://otexts.com/fpp2/stl.html). The only disadvantage of STL compared to previous methods is that it does not handle automatically trading day and calendar variations.
+
+In my idea, we should provide a sort of `decomposition` suite in the library, with default parameters that work well for most cases and some advanced ones to perform most advanced decompositions.
 
 ## Regression models
 
@@ -21,6 +28,8 @@ The standard [method](https://otexts.com/fpp2/expsmooth.html) is simple. However
 Not clear how to fit it in our framework.
 
 Exponential smoothing is not limited to a single method. Effort has been put in improving the base model with seasonality and trend components. 9 variations [are available](https://otexts.com/fpp2/taxonomy.html) depending on how you add trend and seasonality components.
+
+Be careful: Exponential Smoothing requires a non-linear optimization to find the best parameter. The implementation has to be careful to be optimized for speed.
 
 ## ARIMA Models
 

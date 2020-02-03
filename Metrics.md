@@ -1,0 +1,1 @@
+This wiki page is dedicated to the time series metrics that we plan to add in `giotto-time`.

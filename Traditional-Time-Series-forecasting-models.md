@@ -20,3 +20,4 @@ The basic hypothesis is a _stationary_ time series.
 - [AR part](https://otexts.com/fpp2/AR.html): already there. We have to investigate if different methods to solve the linear system are currently used.
 - [MA part](https://otexts.com/fpp2/MA.html): crucial part. How to add it to our framework?
 - [I part](https://otexts.com/fpp2/stationarity.html): necessary since the input time series need to be stationary. We may want to integrate this part with the seasonality/trend removal part of the library.
+- [SARIMA](https://otexts.com/fpp2/seasonal-arima.html): as for the I part, we need to syncronize with the seasonality part of the library to do something consistent.

@@ -1,3 +1,3 @@
 Welcome to the `giotto-time` wiki!
 
-- Discussion on [traditional Time Series forecasting models](Traditional-Time-Series-forecasting-models)
+- [Discussion](Traditional-Time-Series-forecasting-models) on traditional Time Series forecasting models

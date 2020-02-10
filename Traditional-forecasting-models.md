@@ -39,3 +39,7 @@ The basic hypothesis is a _stationary_ time series.
 - [MA part](https://otexts.com/fpp2/MA.html): crucial part. How to add it to our framework?. [Here](https://stats.stackexchange.com/questions/81695/solving-for-arima-and-exponential-smoothing-coefficients) is a reference on how to compute the coefficients.
 - [I part](https://otexts.com/fpp2/stationarity.html): necessary since the input time series need to be stationary. We may want to integrate this part with the seasonality/trend removal part of the library.
 - [SARIMA](https://otexts.com/fpp2/seasonal-arima.html): as for the I part, we need to syncronize with the seasonality part of the library to do something consistent.
+
+Furthermore, we need to implement:
+
+- [ACF and PACF](https://towardsdatascience.com/significance-of-acf-and-pacf-plots-in-time-series-analysis-2fa11a5d10a8). They are used to determine the p and q coefficients in ARIMA.

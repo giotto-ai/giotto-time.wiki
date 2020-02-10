@@ -17,6 +17,10 @@ A lot of decomposition methods are available. We should put some of them in the 
 
 In my idea, we should provide a sort of `decomposition` suite in the library, with default parameters that work well for most cases and some advanced ones to perform most advanced decompositions.
 
+## Transformation
+
+- [Box-Cox transformation](https://otexts.com/fpp2/transformations.html)
+
 ## Regression models
 
 We already implemented a nice interface for regression models.

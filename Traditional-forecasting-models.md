@@ -43,3 +43,4 @@ The basic hypothesis is a _stationary_ time series.
 Furthermore, we need to implement:
 
 - [ACF and PACF](https://towardsdatascience.com/significance-of-acf-and-pacf-plots-in-time-series-analysis-2fa11a5d10a8). They are used to determine the p and q coefficients in ARIMA.
+- [AIC](https://en.wikipedia.org/wiki/Akaike_information_criterion) and [BIC](https://en.wikipedia.org/wiki/Bayesian_information_criterion).

@@ -50,3 +50,11 @@ Furthermore, we need to implement:
 
 - [ACF and PACF](https://towardsdatascience.com/significance-of-acf-and-pacf-plots-in-time-series-analysis-2fa11a5d10a8). They are used to determine the p and q coefficients in ARIMA.
 - [AIC](https://en.wikipedia.org/wiki/Akaike_information_criterion) and [BIC](https://en.wikipedia.org/wiki/Bayesian_information_criterion).
+
+## Hierarchical/grouped time series
+
+Different approaches to tackle the problem:
+
+- [Bottom-up](https://otexts.com/fpp2/bottom-up.html). You forecast the low-level time series and then sum up.
+- [Top-down](https://otexts.com/fpp2/top-down.html). Apparently only for hierarchical structures. You forecast the top-level time series and you split it into its low-level components with **fixed** proportions. There are also methods to forecast proportions.
+- [Middle-level](https://otexts.com/fpp2/middle-out.html). Mix of the previous two. The time series to be forecasted is a mid-level one in the hierarchy diagram

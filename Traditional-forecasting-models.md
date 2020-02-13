@@ -21,6 +21,7 @@ In my idea, we should provide a sort of `decomposition` suite in the library, wi
 
 ## Transformation
 
+- Logaritmic transformation. Useful for example if you want positive forecasts.
 - [Box-Cox transformation](https://otexts.com/fpp2/transformations.html)
 
 ## Regression models

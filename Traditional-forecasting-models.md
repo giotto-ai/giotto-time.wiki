@@ -24,6 +24,16 @@ In my idea, we should provide a sort of `decomposition` suite in the library, wi
 - Logaritmic transformation. Useful for example if you want positive forecasts.
 - [Box-Cox transformation](https://otexts.com/fpp2/transformations.html)
 
+## Residual
+
+[Analysis of the residual](https://otexts.com/fpp2/residuals.html) is very important for time series forecasting.
+We should provide some tools to automatically analyze and plot the residuals. In particular check that the residuals have the following properties:
+
+- Uncorrelated. e.g. with ACF or [Portmanteau tests](https://otexts.com/fpp2/residuals.html)
+- Zero mean. 
+- Constant variance.
+- Normally distributed
+
 ## Regression models
 
 We already implemented a nice interface for regression models.

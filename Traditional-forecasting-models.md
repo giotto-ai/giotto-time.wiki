@@ -24,6 +24,10 @@ In my idea, we should provide a sort of `decomposition` suite in the library, wi
 - Logaritmic transformation. Useful for example if you want positive forecasts.
 - [Box-Cox transformation](https://otexts.com/fpp2/transformations.html)
 
+## Prediction Intervals
+- A general way to compute prediction intervals would be through bootstrap (to investigate further).
+- A way worth investigating would be through [Gradient Boosting](https://scikit-learn.org/stable/auto_examples/ensemble/plot_gradient_boosting_quantile.html)
+
 ## Residual
 
 [Analysis of the residual](https://otexts.com/fpp2/residuals.html) is very important for time series forecasting.

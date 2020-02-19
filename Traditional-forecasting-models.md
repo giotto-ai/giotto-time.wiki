@@ -73,3 +73,4 @@ Different approaches to tackle the problem:
 - [Bottom-up](https://otexts.com/fpp2/bottom-up.html). You forecast the low-level time series and then sum up.
 - [Top-down](https://otexts.com/fpp2/top-down.html). Apparently only for hierarchical structures. You forecast the top-level time series and you split it into its low-level components with **fixed** proportions. There are also methods to forecast proportions.
 - [Middle-level](https://otexts.com/fpp2/middle-out.html). Mix of the previous two. The time series to be forecasted is a mid-level one in the hierarchy diagram
+- [Optimal Reconciliation](https://otexts.com/fpp2/reconciliation.html). First independently produce forecasts for all series at all the levels of the hierarchy and then use a regression model solved by Generalised Least Squares (GLS) estimator to combine these to give coherent forecast.
